@@ -1,0 +1,25 @@
+*.sqlite*
+
+# Dependencies
+/vendor
+/node_modules
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Laravel generated files
+/public/build
+/public/hot
+/storage/*.key
+
+# Logs and cache
+/storage/logs/*
+/bootstrap/cache/*.php
+
+# IDE and operating system
+.idea
+.vscode
+.DS_Store
+Thumbs.db
